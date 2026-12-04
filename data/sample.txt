@@ -1,0 +1,5 @@
+This is a sample text file for testing the TextLoader in LangChain.
+It contains multiple lines of text to demonstrate the loading capabilities.
+The TextLoader should be able to read this file and return the content as a list of documents.
+Each line in this file represents a separate document that can be processed by LangChain.
+This is the last line of the sample text file for testing purposes.
