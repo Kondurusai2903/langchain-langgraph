@@ -3,11 +3,10 @@
 Context for Claude (and Claude Code) working in this repo.
 
 ## What this repo is
-Sai's hands-on learning path for **LangChain 1.x + LangGraph**, layer by layer, ending in one capstone:
+A hands-on learning path for **LangChain 1.x + LangGraph**, layer by layer, ending in one capstone:
 a **claims assistant agent** for bike/motor insurance (claim extraction → memory → policy-doc RAG → tools → human approval → evals).
-Target: confident LangGraph agent + capstone by **31 Dec 2026**; Databricks GenAI after that.
 
-Sai is a full-stack JS developer (React, Node, Postgres) learning Python/AI. Explain Python idioms when they first appear
+The learner comes from full-stack JavaScript (React, Node, Postgres) and is learning Python/AI. Explain Python idioms when they first appear
 (e.g. `itemgetter`, slicing, `setdefault`) and compare to JS where it helps.
 
 ## Layout
@@ -18,7 +17,7 @@ src/practice/
 data/                               ← sample files for document loaders
 README.md                           ← progress table + notebook index
 ```
-Notebook naming: `L<layer>_<part>_<Topic>.ipynb` (e.g. `L3_2a_Trim_Messages.ipynb`). Sai's own practice notebooks keep his names.
+Notebook naming: `L<layer>_<part>_<Topic>.ipynb` (e.g. `L3_2a_Trim_Messages.ipynb`). The learner's own practice notebooks keep their original names.
 
 ## Versions (pinned via uv)
 `langchain 1.5.2` · `langchain-core 1.9.0` · `langgraph 1.2.25` · Python 3.12. Manage deps with `uv add` / `uv sync`.
@@ -45,7 +44,7 @@ Use `init_chat_model("provider:model", temperature=0)`. Groq free tier is 8K tok
 - Current APIs first (`create_agent`, checkpointers, middleware, `with_structured_output`). Legacy `langchain-classic` APIs are taught **for reading old code only**, with the modern equivalent next to them.
 - Verify API claims against the installed versions (run code / inspect source) before stating them. Several things are deprecated:
   `BaseChatMessageHistory` / `InMemoryChatMessageHistory` / `RunnableWithMessageHistory` (core 1.6.4), all `ConversationXMemory` classes (0.3.1).
-- One concept at a time; check understanding before moving on. Only mark a topic ✅ when Sai has run it himself.
+- One concept at a time; check understanding before moving on. Only mark a topic ✅ after it has been run hands-on.
 - "The LLM extracts, your code decides": business rules live in Python, not prompts.
 
 ## Rules
@@ -56,9 +55,6 @@ Use `init_chat_model("provider:model", temperature=0)`. Groq free tier is 8K tok
 ## Progress tracking (keep in sync)
 1. `src/practice/langchain-syllabus-checklist.md`
 2. README progress table + notebook index
-3. Slack workspace: `#langchain-learning` (notes), `#code-snippets` (snippets), "LangChain Progress Tracker" canvas
 
-## Current status (update as we go)
-- L1 ✅ · L2 ✅ (hands-on homework pending)
-- L3 🔄: Parts 1, 2a, 2b (summarizing + facts card) understood · Part 3 Postgres pending · legacy APIs 3/9 · Part 4 (`create_agent` + checkpointer) next
-- L4 RAG and L5 tools/agents/middleware: detailed topic lists in the checklist
+## Current status
+See `src/practice/langchain-syllabus-checklist.md` (✅ done · 🔄 started · ⏳ pending).

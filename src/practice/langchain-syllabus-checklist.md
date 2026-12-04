@@ -29,18 +29,27 @@ Status: ✅ done · 🔄 started · ⏳ pending · Versions checked: langchain 1
 - [ ] 4.4 Vector store: InMemoryVectorStore → Chroma → PGVector (Postgres)
 - [ ] 4.5 Retrievers: as_retriever(), k, search_type="mmr", metadata filter
 - [ ] 4.6 RAG chain in LCEL: itemgetter("question") | retriever | format_docs → prompt → model
-- [ ] 4.7 Citations (source + page) and "I don't know" when context is missing
+- [ ] 4.7 Citations (source + page) and "I don't know" when context is missing (grounding guardrail)
 - [ ] 4.8 Conversational RAG: rewrite follow-ups into full questions before searching
 - [ ] 4.9 Quality basics: inspect retrieved chunks, small test question set, retrieval vs model failures
 - [ ] 4.10 RAG as a tool: search_policy_docs for the agent (bridge to L5)
 
-## Layer 5 — Tools, agents, middleware ⏳ (guide topics 07–10)
+### Advanced RAG (production level)
+Note: in LangChain 1.x, `EnsembleRetriever`, `ContextualCompressionRetriever`, `MultiQueryRetriever`, `ParentDocumentRetriever` and `CrossEncoderReranker` live in **langchain-classic** (moved, not deprecated). `BM25Retriever` and `FlashrankRerank` come from **langchain-community**: import them from there (the `langchain_classic` path for BM25 is a deprecated redirect). `langchain-community` now shows a sunset warning, so check maintained alternatives when we reach these topics. Learn the technique; you can also build each one by hand.
+- [ ] 4.11 Hybrid search: keyword (`BM25Retriever` from langchain-community, needs `rank_bm25`) + vector → EnsembleRetriever (reciprocal rank fusion) · why exact IDs/terms ("IDV", "zero dep", "FIR") need keyword search
+- [ ] 4.12 Reranking: fetch ~20 → rerank → keep top 4 · CrossEncoderReranker / FlashrankRerank via ContextualCompressionRetriever
+- [ ] 4.13 Query transformation: MultiQueryRetriever (several phrasings), HyDE, step-back questions (builds on 4.8 rewriting)
+- [ ] 4.14 Chunking & document structure: ParentDocumentRetriever (small chunks to search, big chunks to answer), section/heading-aware splitting, tables in policy PDFs, metadata enrichment + self-query filters (policy type, version, date)
+- [ ] 4.15 RAG evaluation: retrieval metrics (hit rate, MRR) on a test question set + answer metrics (faithfulness, relevance) · deeper evals in L7
+
+## Layer 5 — Tools, agents, middleware, guardrails ⏳ (guide topics 07–10)
 - [ ] 5.1 Tools 🔄: @tool (docstring = description), args_schema, manual tool loop, ToolMessage + tool_call_id, tool_choice, parallel tool calls, tool errors (bind_tools seen)
 - [ ] 5.2 create_agent: model, tools, system_prompt, response_format, state_schema (facts card in state), checkpointer
 - [ ] 5.3 Middleware hooks: before_agent · before_model · wrap_model_call · after_model · wrap_tool_call · after_agent (decorators + AgentMiddleware classes, @dynamic_prompt)
 - [ ] 5.4 Prebuilt middleware: SummarizationMiddleware, HumanInTheLoopMiddleware, PIIMiddleware, ModelFallbackMiddleware, ModelRetryMiddleware, ModelCallLimitMiddleware, ToolCallLimitMiddleware, ToolRetryMiddleware, LLMToolSelectorMiddleware
 - [ ] 5.5 Extras: InMemoryRateLimiter, caching, astream_events, callbacks, multimodal content blocks, MCP tools (langchain-mcp-adapters)
-- [ ] 5.6 Mini-capstone: claims agent with get_policy, check_coverage, claim_history, search_policy_docs + memory + PII + human approval
+- [ ] 5.6 Guardrails: input checks (prompt injection, off-topic) in before_agent / before_model · PII redact/block (PIIMiddleware) · action approval for risky tools (HumanInTheLoopMiddleware) · loop & cost limits (call-limit middleware) · output checks in after_model (grounded in policy docs, no invented coverage, Pydantic validation) · safe refusals
+- [ ] 5.7 Mini-capstone: claims agent with get_policy, check_coverage, claim_history, search_policy_docs + memory + all guardrails from 5.6
 
 ## Layer 6 — LangGraph
 - [ ] 14 Why LangGraph 🔄 (LCEL vs LangGraph comparison done)
@@ -63,10 +72,9 @@ Status: ✅ done · 🔄 started · ⏳ pending · Versions checked: langchain 1
 - [ ] 28 Evaluation with LangSmith ⏳
 - [ ] 29 Production patterns & migration ⏳
 - [ ] 30 Debugging playbook ⏳
-- After: Databricks GenAI (`databricks-langchain`, Vector Search, model serving) — January goal
 
 ## Legacy (langchain-classic) — don't BUILD with these, but know how to READ them
 LLMChain, RetrievalQA, ConversationChain, ConversationBufferMemory & other memory classes, RunnableWithMessageHistory, AgentExecutor / initialize_agent. Notebook: L3_Legacy_Memory_APIs.
 
-## Capstone (end of December)
+## Capstone
 Claims assistant agent: claim email extraction (L1–2) + memory per thread (L3) + policy-doc RAG (L4) + tools for policy/coverage/history (L5) + human approval for high-value claims (L6) + LangSmith evals (L7).
