@@ -13,8 +13,8 @@ The full topic-by-topic checklist is in [src/practice/langchain-syllabus-checkli
 | 1 | Core building blocks: chat models, messages, prompt templates, structured output | ✅ Done |
 | 2 | LCEL & Runnables | ✅ Done |
 | 3 | Memory: manual history, trimming, summarizing, facts card, Postgres, checkpointers | 🔄 In progress |
-| 4 | RAG: load, split, embed, vector stores, retrievers, citations, conversational RAG | ⏳ Pending |
-| 5 | Tools, agents & middleware: `@tool`, `create_agent`, middleware hooks, MCP tools | ⏳ Pending |
+| 4 | RAG: load, split, embed, vector stores, retrievers, citations, conversational RAG + **advanced RAG** (hybrid search, reranking, query transformation, chunking strategies, RAG evaluation) | ⏳ Pending |
+| 5 | Tools, agents & middleware: `@tool`, `create_agent`, middleware hooks, guardrails (input, PII, human approval, limits, output checks), MCP tools | ⏳ Pending |
 | 6 | LangGraph: state & reducers, ReAct graph by hand, persistence, human-in-the-loop, time travel, streaming, subgraphs, multi-agent, `Send` | ⏳ Pending |
 | 7 | Production: LangSmith tracing & evaluation, Agent Server deployment, debugging | ⏳ Pending |
 
@@ -86,5 +86,3 @@ An agent that brings every layer together:
 - **Layer 5:** tools for policy lookup, coverage checks and claim history, plus PII middleware
 - **Layer 6:** human approval for high-value claims
 - **Layer 7:** LangSmith tracing and evaluations
-
-After the capstone, the next step is Databricks GenAI (`databricks-langchain`, Vector Search, model serving).
