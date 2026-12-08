@@ -1,0 +1,80 @@
+{
+  "insurer": "SurakshaDrive Insurance (fictional)",
+  "last_updated": "2026-12-01",
+  "garages": [
+    {
+      "garage_id": "G-01",
+      "name": "Charminar Auto Care",
+      "city": "Hyderabad",
+      "area": "Kukatpally",
+      "cashless": true,
+      "services": [
+        "body repair",
+        "painting",
+        "glass"
+      ],
+      "hours": "Mon-Sat 9:00-19:00"
+    },
+    {
+      "garage_id": "G-02",
+      "name": "Deccan Motor Works",
+      "city": "Hyderabad",
+      "area": "Gachibowli",
+      "cashless": true,
+      "services": [
+        "body repair",
+        "engine",
+        "electrical"
+      ],
+      "hours": "Mon-Sun 8:00-20:00"
+    },
+    {
+      "garage_id": "G-03",
+      "name": "Pearl City Garage",
+      "city": "Hyderabad",
+      "area": "Secunderabad",
+      "cashless": false,
+      "services": [
+        "body repair",
+        "tyres"
+      ],
+      "hours": "Mon-Sat 10:00-18:00"
+    },
+    {
+      "garage_id": "G-04",
+      "name": "Marina Car Clinic",
+      "city": "Chennai",
+      "area": "Adyar",
+      "cashless": true,
+      "services": [
+        "engine",
+        "flood recovery"
+      ],
+      "hours": "Mon-Sat 9:00-18:00"
+    },
+    {
+      "garage_id": "G-05",
+      "name": "Garden City Motors",
+      "city": "Bengaluru",
+      "area": "Whitefield",
+      "cashless": true,
+      "services": [
+        "body repair",
+        "EV battery"
+      ],
+      "hours": "Mon-Sun 9:00-21:00"
+    },
+    {
+      "garage_id": "G-06",
+      "name": "Sahyadri Auto Hub",
+      "city": "Pune",
+      "area": "Baner",
+      "cashless": false,
+      "services": [
+        "painting",
+        "electrical"
+      ],
+      "hours": "Mon-Fri 9:30-18:30"
+    }
+  ]
+}

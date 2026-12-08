@@ -1,0 +1,14 @@
+Call ID: CALL-778
+Date: 2026-07-20
+Claim ID: CLM-1007
+
+Agent: Good morning, SurakshaDrive claims team. How can I help?
+Customer: My car was parked in the basement and rain water came inside last night.
+Agent: I am sorry to hear that. Did you try to start the engine?
+Customer: No, I did not touch it. My neighbour told me not to.
+Agent: That was the right thing to do. Starting it could have damaged the engine, and that damage needs the Engine Protect add-on.
+Customer: I don't have that add-on. Will you still pay?
+Agent: Flood damage to the cabin and wiring is part of Own Damage cover, so you can claim for it. A surveyor will check the car.
+Customer: How do I move the car to the garage?
+Agent: We pay towing up to 1,500 rupees. I will arrange a tow to Deccan Motor Works in Gachibowli.
+Customer: Thank you. That is a relief.

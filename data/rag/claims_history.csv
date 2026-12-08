@@ -1,0 +1,11 @@
+claim_id,policy_no,car_model,city,claim_date,claim_type,description,claimed_amount_inr,approved_amount_inr,status
+CLM-1001,SD-PC-5001,Hatchback Z1,Hyderabad,2026-01-14,Accident,Rear bumper damaged by a truck at a signal,18500,11200,Settled
+CLM-1002,SD-PC-5002,Sedan S4,Chennai,2026-02-03,Flood,Engine failed after driver restarted car in flood water; no Engine Protect add-on,142000,0,Rejected
+CLM-1003,SD-PC-5003,SUV X7,Bengaluru,2026-02-21,Theft,Car stolen from street parking; FIR filed the same day,985000,983000,Settled
+CLM-1004,SD-PC-5004,Hatchback Z1,Hyderabad,2026-03-09,Glass,Windshield cracked by a stone on the highway,9200,8200,Settled
+CLM-1005,SD-PC-5005,Sedan S4,Mumbai,2026-04-17,Accident,Driver did not hold a valid driving licence,67000,0,Rejected
+CLM-1006,SD-PC-5006,SUV X7,Pune,2026-05-28,Fire,Short circuit started a fire in the engine bay,310000,268000,Settled
+CLM-1007,SD-PC-5007,Hatchback Z1,Hyderabad,2026-07-19,Flood,Water entered the cabin while the car was parked; engine not started,54000,41500,Settled
+CLM-1008,SD-PC-5008,Sedan S4,Delhi,2026-08-30,Accident,Side door and mirror damaged; Zero Depreciation add-on active,36000,35000,Settled
+CLM-1009,SD-PC-5009,SUV X7,Hyderabad,2026-10-11,Accident,Front collision; surveyor report awaited,225000,,Under review
+CLM-1010,SD-PC-5010,Hatchback Z1,Kochi,2026-11-05,Accident,Car was being used for paid delivery at the time of accident,48000,0,Rejected
